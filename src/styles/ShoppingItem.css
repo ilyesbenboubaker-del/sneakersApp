@@ -1,0 +1,164 @@
+.sneaker-item {
+  position: relative;
+  background: #fafafa; /* fond gris clair au lieu de blanc pur */
+  border-radius: 16px; /* coins plus arrondis */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08); /* ombre plus douce */
+  padding: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid #ddd;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+}
+
+.sneaker-item:hover {
+  transform: translateY(-8px) scale(1.02); /* effet plus marqué */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Style pour les images de sneakers */
+.sneaker-image {
+  width: 85%; /* légèrement plus large */
+  height: 150px; /* un peu plus grande */
+  border-radius: 12px;
+  margin: 0 auto 14px auto;
+  object-fit: cover;
+  display: block;
+  border: 2px solid #eee; /* contour léger */
+}
+
+.sneaker-item h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.4rem;
+  color: #222;
+  font-weight: 700;
+  letter-spacing: 0.5px; /* style différent */
+}
+
+.sneaker-item p {
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.sneaker-brand {
+  color: #666;
+  font-size: 1rem;
+  font-style: italic; /* ajout d’un style distinctif */
+}
+
+/* Prix en bleu turquoise */
+.sneaker-price {
+  color: #00bfa5;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+/* Style comme un badge */
+.sneaker-style {
+  background: #e0f7fa;
+  color: #00695c;
+  padding: 5px 14px;
+  border-radius: 24px;
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 8px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Section des avis */
+.sneaker-review {
+  border-top: 2px dashed #ccc;
+  padding-top: 14px;
+  margin-top: 14px;
+}
+
+.sneaker-review > div {
+  margin: 8px 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+/* Badge best-seller revisité */
+.best-seller-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px; /* déplacé à gauche */
+  background: linear-gradient(90deg, #ff9800, #f44336);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+}
+
+.sneaker-item.best-seller {
+  border: 2px solid #ff9800;
+  box-shadow: 0 6px 20px rgba(255, 152, 0, 0.3);
+}
+
+.sneaker-item.best-seller:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 10px 30px rgba(255, 152, 0, 0.4);
+}
+
+/* Bouton voir avis revisité */
+.voir-avis {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.voir-avis:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  transform: scale(1.07);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+.voir-avis:active {
+  transform: scale(0.95);
+}
+
+/* Bouton ajouter au panier revisité */
+.add-to-cart-btn {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: linear-gradient(135deg, #185a9d, #43cea2);
+  transform: scale(1.07);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+.add-to-cart-btn:active {
+  transform: scale(0.95);
+}
+
+/* Avis détaillés */
+.avis-details {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 12px;
+  background: #f1f1f1;
+  padding: 12px;
+  border-radius: 8px;
+}

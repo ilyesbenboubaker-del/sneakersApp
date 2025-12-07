@@ -1,0 +1,41 @@
+.banner {
+    display: flex; /* aligner logo et contenu */
+    align-items: center;
+    justify-content: flex-start; /* contenu collé à gauche */
+    padding: 20px 40px; /* padding différent */
+    background: linear-gradient(90deg, #4b8800, #feb47b); /* nouveau dégradé orange/rose */
+    color: #222; /* texte sombre */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* ombre plus marquée */
+}
+
+/* style du logo à droite */
+.banner-logo {
+    height: 100px; /* taille réduite */
+    width: auto;
+    background: rgba(0, 0, 0, 0.1); /* fond gris transparent */
+    padding: 10px;
+    border-radius: 50%; /* logo arrondi en cercle */
+    margin-left: auto; /* pousse le logo à droite */
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* conteneur du texte à gauche */
+.banner-content {
+    text-align: left;
+    flex-grow: 1;
+}
+
+.banner-content h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #fff; /* titre en blanc pour contraste */
+}
+
+.banner-content p {
+    margin: 0;
+    font-size: 1.2rem;
+    opacity: 0.9;
+    font-style: normal; /* plus sobre */
+    color: #f0f0f0; /* gris clair */
+}

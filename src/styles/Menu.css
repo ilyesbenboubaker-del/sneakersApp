@@ -1,0 +1,45 @@
+.menu {
+  width: 100%; /* prend toute la largeur */
+  background: linear-gradient(90deg, #4facfe, #00f2fe); /* dégradé bleu moderne */
+  padding: 15px 30px; /* plus d’espace */
+  box-sizing: border-box;
+  border-bottom: 2px solid #2c3e50; /* bordure plus marquée */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* ombre sous le menu */
+}
+
+.menu-list {
+  display: flex;
+  justify-content: space-evenly; /* espace uniforme */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-item {
+  position: relative; /* nécessaire pour l’effet underline */
+  cursor: pointer;
+  font-weight: 600;
+  color: #fff; /* texte blanc pour contraste */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: color 0.3s ease;
+}
+
+.menu-item:hover {
+  color: #ffe082; /* jaune clair au survol */
+}
+
+/* effet underline animé */
+.menu-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #ffe082;
+  transition: width 0.3s ease;
+}
+
+.menu-item:hover::after {
+  width: 100%;
+}

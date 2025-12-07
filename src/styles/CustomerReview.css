@@ -1,0 +1,17 @@
+/* Zone des retours clients */
+.sneaker-review {
+  border-top: 2px dashed #ccc;       /* ligne en pointillés plus visible */
+  padding-top: 20px;                 /* espace plus grand */
+  margin-top: 20px;
+  background-color: #f9f9f9;         /* fond gris clair pour démarquer la section */
+  border-radius: 8px;                /* coins arrondis */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* légère ombre */
+}
+
+.sneaker-review > div {
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;    /* contenu réparti gauche/droite */
+  align-items: flex-start;           /* alignement en haut plutôt qu’au centre */
+  gap: 12px;                         /* espace plus large entre éléments */
+}
